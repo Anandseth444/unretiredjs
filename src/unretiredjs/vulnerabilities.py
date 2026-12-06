@@ -1170,7 +1170,33 @@ definitions = {   '@angular/core': {   'extractors': {   'filecontent': [   '/\\
                                                             'https://github.com/cure53/DOMPurify/pull/1672',
                                                             'https://github.com/cure53/DOMPurify/releases/tag/3.4.17',
                                                             'https://github.com/cure53/DOMPurify/security/advisories/GHSA-cg2g-xh64-v4q7'],
-                                                'severity': 'critical'}]},
+                                                'severity': 'critical'},
+                                            {   'atOrAbove': '0',
+                                                'below': '3.4.18',
+                                                'cwe': ['CWE-1336', 'CWE-79'],
+                                                'identifiers': {   'CVE': ['CVE-2026-140391'],
+                                                                   'githubID': 'GHSA-qm7q-q8h9-jg8q',
+                                                                   'summary': 'DOMPurify: SAFE_FOR_TEMPLATES bypass: '
+                                                                              'template expressions reassemble when '
+                                                                              'sanitized output is reparsed (nested '
+                                                                              '<form> and orphaned end tags)'},
+                                                'info': [   'https://github.com/cure53/DOMPurify/security/advisories/GHSA-qm7q-q8h9-jg8q',
+                                                            'https://www.vulncheck.com/advisories/dompurify-before-3.4.18-safe-for-templates-bypass-leading-to-xss'],
+                                                'severity': 'medium'},
+                                            {   'atOrAbove': '0',
+                                                'below': '3.5.0',
+                                                'cwe': ['CWE-1336', 'CWE-79'],
+                                                'identifiers': {   'CVE': ['CVE-2026-144292'],
+                                                                   'githubID': 'GHSA-hrxw-jjj6-2g2j',
+                                                                   'summary': 'DOMPurify SAFE_FOR_TEMPLATES bypass: '
+                                                                              'nested <form> makes a template '
+                                                                              'expression reassemble when sanitized '
+                                                                              'output is reparsed'},
+                                                'info': [   'https://github.com/cure53/DOMPurify/commit/d05b24333a25f6f2e949493749523563f15230e2',
+                                                            'https://github.com/cure53/DOMPurify/pull/1744',
+                                                            'https://github.com/cure53/DOMPurify/releases/tag/3.5.0',
+                                                            'https://github.com/cure53/DOMPurify/security/advisories/GHSA-hrxw-jjj6-2g2j'],
+                                                'severity': 'high'}]},
     'DWR': {   'extractors': {'filecontent': [' dwr-([0-9][0-9.a-z_-]+).jar'], 'func': ['dwr.version']},
                'npmname': 'dwr',
                'vulnerabilities': [   {   'below': '1.1.4',
@@ -3058,6 +3084,34 @@ definitions = {   '@angular/core': {   'extractors': {   'filecontent': [   '/\\
                                                                               'tooltip/popover'},
                                                 'info': [   'https://github.com/advisories/GHSA-9v3m-8fp8-mj99',
                                                             'https://github.com/twbs/bootstrap/issues/28236'],
+                                                'severity': 'medium'},
+                                            {   'atOrAbove': '6.0.0-alpha.1',
+                                                'below': '6.0.0-alpha.2',
+                                                'cwe': ['CWE-79', 'CWE-83'],
+                                                'identifiers': {   'CVE': ['CVE-2026-141416'],
+                                                                   'githubID': 'GHSA-hhp5-vh47-5858',
+                                                                   'summary': 'Bootstrap: Datepicker data API turns a '
+                                                                              'sanitizer-preserved '
+                                                                              '`data-bs-vcp-options` attribute into '
+                                                                              'executable calendar HTML'},
+                                                'info': [   'https://gist.github.com/superboy-zjc/addeea5eb1e971c01274f72185ba9b1c',
+                                                            'https://github.com/twbs/bootstrap/commit/0710e4096c854c3be6a4a7a2bba404f93d449993',
+                                                            'https://github.com/twbs/bootstrap/releases/tag/v6.0.0-alpha.2',
+                                                            'https://github.com/twbs/bootstrap/security/advisories/GHSA-hhp5-vh47-5858'],
+                                                'severity': 'medium'},
+                                            {   'atOrAbove': '6.0.0-alpha.1',
+                                                'below': '6.0.0-alpha.2',
+                                                'cwe': ['CWE-79', 'CWE-83'],
+                                                'identifiers': {   'CVE': ['CVE-2026-141468'],
+                                                                   'githubID': 'GHSA-pj28-6c95-2682',
+                                                                   'summary': 'Bootstrap: The Toggler plugin turns '
+                                                                              'sanitizer-approved `data-*` attributes '
+                                                                              'into an executable inline event '
+                                                                              'handler'},
+                                                'info': [   'https://gist.github.com/superboy-zjc/a5fee7d574d970728defaa7aa21aa19b',
+                                                            'https://github.com/twbs/bootstrap/commit/9598cdc049926a161de7401d4ac05e091e6ed80d',
+                                                            'https://github.com/twbs/bootstrap/releases/tag/v6.0.0-alpha.2',
+                                                            'https://github.com/twbs/bootstrap/security/advisories/GHSA-pj28-6c95-2682'],
                                                 'severity': 'medium'}]},
     'bootstrap-select': {   'extractors': {   'filecontent': [   '.\\.data\\("selectpicker",.=new '
                                                                  '.\\(this,.\\)\\)\\}"string"==typeof '
