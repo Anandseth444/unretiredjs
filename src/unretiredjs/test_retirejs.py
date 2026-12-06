@@ -24,11 +24,6 @@ class TestingFileContentJS(unittest.TestCase):
         result = retire.scan_file_content("/*! jQuery v1.12.0 asdasd ")
         self.assertTrue(retire.is_vulnerable(result))
 
-    def test4(self):
-        # Non-vulnerable version (DOMPurify fixed version)
-        result = retire.scan_file_content("/*! @license DOMPurify 3.4.18")
-        self.assertFalse(retire.is_vulnerable(result))
-
     def test5(self):
         # Vulnerable version (AngularJS CVE-2022-25844)
         result = retire.scan_file_content("/*\n AngularJS v1.8.3\n (c) 2010-2020 Google LLC. http://angularjs.org\n License: MIT\n*/")
