@@ -4121,7 +4121,7 @@ definitions = {   '@angular/core': {   'extractors': {   'filecontent': [   '/\\
                                   'uri': [   '/gsap/([0-9][0-9.a-z_-]+)/(?:gsap|TweenMax|TweenLite)(?:\\.min)?\\.js',
                                              '/gsap@([0-9][0-9.a-z_-]+)/']},
                 'vulnerabilities': [   {   'below': '3.6.0',
-                                           'cwe': ['CWE-1321', 'CWE-400'],
+                                           'cwe': ['CWE-400'],
                                            'identifiers': {   'CVE': ['CVE-2020-28478'],
                                                               'githubID': 'GHSA-6g8v-hpgw-h2v7',
                                                               'summary': 'Prototype pollution in gsap'},
