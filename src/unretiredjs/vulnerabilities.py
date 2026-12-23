@@ -2885,6 +2885,21 @@ definitions = {   '@angular/core': {   'extractors': {   'filecontent': [   '/\\
                                                         'https://github.com/axios/axios/pull/11141',
                                                         'https://github.com/axios/axios/releases/tag/v1.20.0',
                                                         'https://github.com/axios/axios/security/advisories/GHSA-r4gj-5m52-g5wh'],
+                                            'severity': 'high'},
+                                        {   'atOrAbove': '1.7.6',
+                                            'below': '1.21.0',
+                                            'cwe': ['CWE-1321'],
+                                            'identifiers': {   'CVE': ['CVE-2026-139876'],
+                                                               'githubID': 'GHSA-6746-99mh-37fc',
+                                                               'summary': 'axios: Prototype-polluted unsubscribe '
+                                                                          'causes an uncaught exception in fetch '
+                                                                          'signal cleanup'},
+                                            'info': [   'https://github.com/axios/axios/blob/v1.20.0/lib/helpers/composeSignals.js#L36-L46',
+                                                        'https://github.com/axios/axios/commit/2498c233438eb72c9a9ee8540ded19c6ef4224fa',
+                                                        'https://github.com/axios/axios/pull/11242',
+                                                        'https://github.com/axios/axios/releases/tag/v1.21.0',
+                                                        'https://github.com/axios/axios/security/advisories/GHSA-6746-99mh-37fc',
+                                                        'https://www.vulncheck.com/advisories/axios-1.7.6-before-1.21.0-denial-of-service-via-prototype-polluted-unsubscribe'],
                                             'severity': 'high'}]},
     'backbone.js': {   'basePurl': 'pkg:npm/backbone',
                        'bowername': ['backbone', 'backbonejs'],
@@ -4029,7 +4044,22 @@ definitions = {   '@angular/core': {   'extractors': {   'filecontent': [   '/\\
                                             'severity': 'high'}]},
     'es-toolkit': {   'extractors': {   'filename': ['es-toolkit-([0-9][0-9.a-z_-]+)(?:\\.min)?\\.js'],
                                         'uri': ['/es-toolkit@([0-9][0-9.a-z_-]+)/']},
-                      'vulnerabilities': []},
+                      'vulnerabilities': [   {   'atOrAbove': '1.26.0',
+                                                 'below': '1.53.1',
+                                                 'cwe': ['CWE-1336', 'CWE-94', 'CWE-95'],
+                                                 'identifiers': {   'CVE': ['CVE-2026-144776'],
+                                                                    'githubID': 'GHSA-mc5p-3gj7-h877',
+                                                                    'summary': 'es-toolkit `compat` `template` '
+                                                                               'compiles attacker-controlled options '
+                                                                               'into executable source (three '
+                                                                               'injection sites)'},
+                                                 'info': [   'https://github.com/toss/es-toolkit/commit/7204b9b47cfb07e1ada0b0aa6d089660d1b51693',
+                                                             'https://github.com/toss/es-toolkit/releases/tag/v1.53.1',
+                                                             'https://github.com/toss/es-toolkit/security/advisories/GHSA-mc5p-3gj7-h877',
+                                                             'https://vuldb.com/cve/CVE-2026-144776',
+                                                             'https://vuldb.com/submit/1083877',
+                                                             'https://vuldb.com/vuln/449626'],
+                                                 'severity': 'high'}]},
     'flowplayer': {   'extractors': {   'filename': ['flowplayer-([0-9][0-9.a-z_-]+)(\\.min)?\\.js'],
                                         'uri': ['flowplayer-([0-9][0-9.a-z_-]+)(\\.min)?\\.js']},
                       'vulnerabilities': [   {   'below': '5.4.3',
@@ -4378,7 +4408,27 @@ definitions = {   '@angular/core': {   'extractors': {   'filecontent': [   '/\\
                                                                                'when compiling templates'},
                                                  'info': ['https://nvd.nist.gov/vuln/detail/CVE-2021-23369'],
                                                  'severity': 'high'},
-                                             {   'atOrAbove': '4.0.0',
+                                             {   'atOrAbove': '0',
+                                                 'below': '4.7.9',
+                                                 'cwe': ['CWE-116', 'CWE-79', 'CWE-94'],
+                                                 'identifiers': {   'CVE': ['CVE-2026-33941'],
+                                                                    'githubID': 'GHSA-xjpj-3mr7-gcpf',
+                                                                    'summary': 'The Handlebars CLI precompiler is '
+                                                                               'vulnerable to code injection through '
+                                                                               'multiple unsanitized inputs: template '
+                                                                               'file names, the namespace (-n), '
+                                                                               'CommonJS path (-c), and AMD path (-h) '
+                                                                               'options are all interpolated into '
+                                                                               'generated JavaScript without escaping. '
+                                                                               'An attacker who controls these values '
+                                                                               'can inject arbitrary JavaScript that '
+                                                                               'executes when the generated bundle is '
+                                                                               'loaded.'},
+                                                 'info': [   'https://github.com/handlebars-lang/handlebars.js/commit/68d8df5a88e0a26fe9e6084c5c6aaebe67b07da2',
+                                                             'https://github.com/handlebars-lang/handlebars.js/releases/tag/v4.7.9',
+                                                             'https://github.com/handlebars-lang/handlebars.js/security/advisories/GHSA-xjpj-3mr7-gcpf'],
+                                                 'severity': 'high'},
+                                             {   'atOrAbove': '3.0.0',
                                                  'below': '4.7.9',
                                                  'cwe': ['CWE-1321', 'CWE-79'],
                                                  'identifiers': {   'CVE': ['CVE-2026-33916'],
@@ -4397,7 +4447,7 @@ definitions = {   '@angular/core': {   'extractors': {   'filecontent': [   '/\\
                                                              'https://github.com/handlebars-lang/handlebars.js/releases/tag/v4.7.9',
                                                              'https://github.com/handlebars-lang/handlebars.js/security/advisories/GHSA-2qvq-rjwj-gvw9'],
                                                  'severity': 'medium'},
-                                             {   'atOrAbove': '4.0.0',
+                                             {   'atOrAbove': '3.0.0',
                                                  'below': '4.7.9',
                                                  'cwe': ['CWE-843', 'CWE-94'],
                                                  'identifiers': {   'CVE': ['CVE-2026-33937'],
@@ -4416,6 +4466,24 @@ definitions = {   '@angular/core': {   'extractors': {   'filecontent': [   '/\\
                                                              'https://github.com/handlebars-lang/handlebars.js/releases/tag/v4.7.9',
                                                              'https://github.com/handlebars-lang/handlebars.js/security/advisories/GHSA-2w6w-674q-4c4q'],
                                                  'severity': 'critical'},
+                                             {   'atOrAbove': '3.0.0',
+                                                 'below': '4.7.9',
+                                                 'cwe': ['CWE-843', 'CWE-94'],
+                                                 'identifiers': {   'CVE': ['CVE-2026-33940'],
+                                                                    'githubID': 'GHSA-xhpv-hc6g-r9c6',
+                                                                    'summary': 'Handlebars is vulnerable to Remote '
+                                                                               'Code Execution through dynamic partial '
+                                                                               'lookups. A crafted object with call: '
+                                                                               'true placed in the template context '
+                                                                               'bypasses resolvePartial() guards and '
+                                                                               'causes the runtime to compile the '
+                                                                               'object as a Handlebars AST via '
+                                                                               'env.compile(), executing injected '
+                                                                               'JavaScript on the server.'},
+                                                 'info': [   'https://github.com/handlebars-lang/handlebars.js/commit/68d8df5a88e0a26fe9e6084c5c6aaebe67b07da2',
+                                                             'https://github.com/handlebars-lang/handlebars.js/releases/tag/v4.7.9',
+                                                             'https://github.com/handlebars-lang/handlebars.js/security/advisories/GHSA-xhpv-hc6g-r9c6'],
+                                                 'severity': 'high'},
                                              {   'atOrAbove': '4.0.0',
                                                  'below': '4.7.9',
                                                  'cwe': ['CWE-843', 'CWE-94'],
@@ -4470,44 +4538,6 @@ definitions = {   '@angular/core': {   'extractors': {   'filecontent': [   '/\\
                                                              'https://github.com/handlebars-lang/handlebars.js/releases/tag/v4.7.9',
                                                              'https://github.com/handlebars-lang/handlebars.js/security/advisories/GHSA-9cx6-37pm-9jff'],
                                                  'severity': 'high'},
-                                             {   'atOrAbove': '4.0.0',
-                                                 'below': '4.7.9',
-                                                 'cwe': ['CWE-843', 'CWE-94'],
-                                                 'identifiers': {   'CVE': ['CVE-2026-33940'],
-                                                                    'githubID': 'GHSA-xhpv-hc6g-r9c6',
-                                                                    'summary': 'Handlebars is vulnerable to Remote '
-                                                                               'Code Execution through dynamic partial '
-                                                                               'lookups. A crafted object with call: '
-                                                                               'true placed in the template context '
-                                                                               'bypasses resolvePartial() guards and '
-                                                                               'causes the runtime to compile the '
-                                                                               'object as a Handlebars AST via '
-                                                                               'env.compile(), executing injected '
-                                                                               'JavaScript on the server.'},
-                                                 'info': [   'https://github.com/handlebars-lang/handlebars.js/commit/68d8df5a88e0a26fe9e6084c5c6aaebe67b07da2',
-                                                             'https://github.com/handlebars-lang/handlebars.js/releases/tag/v4.7.9',
-                                                             'https://github.com/handlebars-lang/handlebars.js/security/advisories/GHSA-xhpv-hc6g-r9c6'],
-                                                 'severity': 'high'},
-                                             {   'atOrAbove': '4.0.0',
-                                                 'below': '4.7.9',
-                                                 'cwe': ['CWE-116', 'CWE-79', 'CWE-94'],
-                                                 'identifiers': {   'CVE': ['CVE-2026-33941'],
-                                                                    'githubID': 'GHSA-xjpj-3mr7-gcpf',
-                                                                    'summary': 'The Handlebars CLI precompiler is '
-                                                                               'vulnerable to code injection through '
-                                                                               'multiple unsanitized inputs: template '
-                                                                               'file names, the namespace (-n), '
-                                                                               'CommonJS path (-c), and AMD path (-h) '
-                                                                               'options are all interpolated into '
-                                                                               'generated JavaScript without escaping. '
-                                                                               'An attacker who controls these values '
-                                                                               'can inject arbitrary JavaScript that '
-                                                                               'executes when the generated bundle is '
-                                                                               'loaded.'},
-                                                 'info': [   'https://github.com/handlebars-lang/handlebars.js/commit/68d8df5a88e0a26fe9e6084c5c6aaebe67b07da2',
-                                                             'https://github.com/handlebars-lang/handlebars.js/releases/tag/v4.7.9',
-                                                             'https://github.com/handlebars-lang/handlebars.js/security/advisories/GHSA-xjpj-3mr7-gcpf'],
-                                                 'severity': 'high'},
                                              {   'atOrAbove': '4.6.0',
                                                  'below': '4.7.9',
                                                  'cwe': ['CWE-1321'],
@@ -4523,6 +4553,19 @@ definitions = {   '@angular/core': {   'extractors': {   'filecontent': [   '/\\
                                                                                'inconsistent security boundary.'},
                                                  'info': [   'https://github.com/handlebars-lang/handlebars.js/releases/tag/v4.7.9',
                                                              'https://github.com/handlebars-lang/handlebars.js/security/advisories/GHSA-7rx3-28cr-v5wh'],
+                                                 'severity': 'medium'},
+                                             {   'atOrAbove': '0',
+                                                 'below': '4.7.10',
+                                                 'cwe': ['CWE-116'],
+                                                 'identifiers': {   'CVE': ['CVE-2026-106444'],
+                                                                    'githubID': 'GHSA-xw65-4hp5-5hc7',
+                                                                    'summary': 'Handlebars: JavaScript Injection via '
+                                                                               'Unsafe Inline Embedding of Precompiled '
+                                                                               'Templates'},
+                                                 'info': [   'https://github.com/handlebars-lang/handlebars.js/commit/609d1b11c833c9a3e00f56f2f34d22f425446725',
+                                                             'https://github.com/handlebars-lang/handlebars.js/pull/2185',
+                                                             'https://github.com/handlebars-lang/handlebars.js/releases/tag/v4.7.10',
+                                                             'https://github.com/handlebars-lang/handlebars.js/security/advisories/GHSA-xw65-4hp5-5hc7'],
                                                  'severity': 'medium'},
                                              {   'atOrAbove': '3.0.0',
                                                  'below': '4.7.10',
@@ -4548,20 +4591,7 @@ definitions = {   '@angular/core': {   'extractors': {   'filecontent': [   '/\\
                                                              'https://github.com/handlebars-lang/handlebars.js/pull/2185',
                                                              'https://github.com/handlebars-lang/handlebars.js/releases/tag/v4.7.10',
                                                              'https://github.com/handlebars-lang/handlebars.js/security/advisories/GHSA-8r5x-fm3f-whwj'],
-                                                 'severity': 'critical'},
-                                             {   'atOrAbove': '4.0.0',
-                                                 'below': '4.7.10',
-                                                 'cwe': ['CWE-116'],
-                                                 'identifiers': {   'CVE': ['CVE-2026-106444'],
-                                                                    'githubID': 'GHSA-xw65-4hp5-5hc7',
-                                                                    'summary': 'Handlebars: JavaScript Injection via '
-                                                                               'Unsafe Inline Embedding of Precompiled '
-                                                                               'Templates'},
-                                                 'info': [   'https://github.com/handlebars-lang/handlebars.js/commit/609d1b11c833c9a3e00f56f2f34d22f425446725',
-                                                             'https://github.com/handlebars-lang/handlebars.js/pull/2185',
-                                                             'https://github.com/handlebars-lang/handlebars.js/releases/tag/v4.7.10',
-                                                             'https://github.com/handlebars-lang/handlebars.js/security/advisories/GHSA-xw65-4hp5-5hc7'],
-                                                 'severity': 'medium'}]},
+                                                 'severity': 'critical'}]},
     'highcharts': {   'extractors': {   'filecontent': [   'product:"Highcharts",version:"([0-9][0-9.a-z_-]+)"',
                                                            'product="Highcharts"[,;].\\.version="([0-9][0-9.a-z_-]+)"'],
                                         'uri': ['highcharts/([0-9][0-9.a-z_-]+)/highcharts(\\.min)?\\.js']},
