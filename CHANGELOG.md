@@ -1,3 +1,8 @@
+## [1.4.29] - 2026-12-27
+
+### Added
+- Updated RetireJS vulnerability database
+
 ## [1.4.28] - 2026-12-23
 
 ### Added
